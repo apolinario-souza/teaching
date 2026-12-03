@@ -87,8 +87,8 @@ Como realizar o download dos slides da aula, clique [aqui](https://youtu.be/fTLS
 | 26 | 13/11 | 43h20 | [Processamento de informações e tomada de decisão][16]  |  Schmidt (2016), cap. 2| |
 | 27 | 16/11 | 45h00 | [Processamento de informações e tomada de decisão][16] |  Schmidt (2016), cap. 2| |
 | 28 | 20/11 | 46h40 | [Processamento de informações e tomada de decisão][16]|  Schmidt (2016), cap. 2| ||
-| 29 | 23/11 | 48h20 | Contribuições sensoriais para o controle motor|  Schmidt (2016), cap. 4| ||
-| 30 | 27/11 | 50h00 | Contribuições sensoriais para o controle motor |Schmidt (2016), cap. 4|
+| 29 | 23/11 | 48h20 | [Contribuições sensoriais para o controle motor][21]|  Schmidt (2016), cap. 4| ||
+| 30 | 27/11 | 50h00 | [Contribuições sensoriais para o controle motor][21] |Schmidt (2016), cap. 4|
 | 31 | 30/11 | 51h40 | Controle postural|Schmidt (2016), cap. 4|
 | 32 | 04/12 | 53h20 |**Avaliação 3** | — | — |
 | 33 | 07/12 | 55h00 | Recuperação | — | — |
@@ -119,6 +119,7 @@ Alterações no cronograma e conteúdo programático poderão ocorrer no decorre
 [14]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Transferencia.pdf
 [15]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Teorias_de_aprendizagem.pdf
 [16]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Processamento_informacao.pdf
+[21]:[https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/sistema_sensorial.pdf
 
 
 
