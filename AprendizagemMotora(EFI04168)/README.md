@@ -1,4 +1,3 @@
-
 # **Aprendizagem Motora (EFI04168)**
 
 
@@ -119,7 +118,7 @@ Alterações no cronograma e conteúdo programático poderão ocorrer no decorre
 [14]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Transferencia.pdf
 [15]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Teorias_de_aprendizagem.pdf
 [16]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/Processamento_informacao.pdf
-[21]:[https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/sistema_sensorial.pdf
+[21]:https://apolinario-souza.github.io/Aprendizagem_Motora_graduacao/sistema_sensorial.pdf
 
 
 
